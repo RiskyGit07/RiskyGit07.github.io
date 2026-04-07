@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Portofolio Testing | Dev Creative</title>
+  <!-- Font Awesome 6 (Gratis, untuk ikon) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="container nav-flex">
+    <div class="logo"> ✦ devTesting</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Proyek</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container hero">
+      <div class="avatar">
+        <i class="fas fa-code"></i>
+      </div>
+      <h1>Moh. Risky</h1>
+      <div class="tagline">Frontend Enthusiast & UI Tester | Menciptakan antarmuka yang cepat & responsif</div>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">Lihat Proyek <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Keahlian Teknis</h2>
+      <div class="skills-grid" id="skillsContainer">
+        <!-- JS akan inject dynamic dari array -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Portofolio) -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Proyek Unggulan</h2>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project cards akan di-load via javascript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Hubungi Saya</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div><strong>Email</strong><br>rangga.test@devportfolio.com</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div><strong>GitHub</strong><br>github.com/rangga-devtest</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div><strong>LinkedIn</strong><br>linkedin.com/in/rangga-test</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><strong>Lokasi</strong><br>Jakarta, Indonesia (Remote)</div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form id="testForm">
+            <input type="text" id="name" placeholder="Nama lengkap" required>
+            <input type="email" id="email" placeholder="Alamat email" required>
+            <textarea rows="4" id="message" placeholder="Tulis pesan testing Anda ..." required></textarea>
+            <button type="submit" id="submitBtn">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+            <div id="formFeedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Moh. Risky — Portofolio Testing | Dibangun dengan HTML, CSS, JavaScript murni</p>
+    <p style="margin-top: 0.5rem; font-size: 0.8rem;"><i class="fas fa-sync-alt"></i> Mode testing interaktif & responsif</p>
+  </div>
+</footer>
+
+<!-- JavaScript Eksternal -->
+<script src="script.js"></script>
+</body>
+</html>
